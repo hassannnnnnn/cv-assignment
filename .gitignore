@@ -1,0 +1,6 @@
+data/
+results/train/
+results/native_val/
+results_quick/
+__pycache__/
+.ipynb_checkpoints/
